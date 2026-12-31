@@ -4,6 +4,7 @@
 *{box-sizing:border-box}body{margin:0;font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#faf6ee;color:#2b2620}
 header{background:#2b2620;color:#faf6ee;padding:28px 20px 22px}
 header h1{margin:0 0 8px;font-size:30px}header p{margin:0;color:#d8cdb8;font-size:14px}
+header .updated{margin:0 0 12px;color:#f0c75e;font-size:14px;font-weight:600}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:14px 16px 4px}
 .chip{flex:none;border:1px solid #d8cdb8;background:#fff;border-radius:999px;padding:7px 14px;font-size:14px}
 .chip.on{background:#2b2620;color:#faf6ee}
@@ -22,408 +23,478 @@ h2{margin:2px 0;font-size:19px;line-height:1.35}
 border-radius:12px;padding:13px;margin-top:12px;font-size:16px;font-weight:600}
 footer{text-align:center;color:#7a7064;font-size:13px;padding:0 16px 28px}
 </style></head><body>
-<header><h1>羊毛情报站</h1><p>共 58 条可领 · 常州 + 伦敦 · 每天 08:00/12:00/20:00 更新</p></header>
-<div class="chips"><button class="chip on" data-f="">全部</button><button class="chip" data-f="免费API和Token额度">免费API和Token额度</button><button class="chip" data-f="免费服务器">免费服务器</button><button class="chip" data-f="Steam/Epic免费游戏">Steam/Epic免费游戏</button><button class="chip" data-f="AI会员">AI会员</button><button class="chip" data-f="隐藏优惠兑换码">隐藏优惠兑换码</button><button class="chip" data-f="免费域名和网站托管">免费域名和网站托管</button><button class="chip" data-f="正版软件授权">正版软件授权</button><button class="chip" data-f="平台会员限免">平台会员限免</button></div>
-<main><article class="card s" data-cat="免费API和Token额度">
+<header><p class="updated">最近更新：2026年12月31日 12:01（北京时间）</p><h1>羊毛情报站</h1><p>共 68 条可领 · 常州 + 伦敦 · 计划每天 08:00/12:00/20:00 更新</p></header>
+<div class="chips"><button class="chip on" data-f="">全部</button><button class="chip" data-f="__london__">🇬🇧 伦敦</button><button class="chip" data-f="免费API和Token额度">免费API和Token额度</button><button class="chip" data-f="免费服务器">免费服务器</button><button class="chip" data-f="Steam/Epic免费游戏">Steam/Epic免费游戏</button><button class="chip" data-f="AI会员">AI会员</button><button class="chip" data-f="隐藏优惠兑换码">隐藏优惠兑换码</button><button class="chip" data-f="免费域名和网站托管">免费域名和网站托管</button><button class="chip" data-f="正版软件授权">正版软件授权</button><button class="chip" data-f="平台会员限免">平台会员限免</button></div>
+<main><article class="card s" data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gS">S</span><h2>腾讯云 TokenHub 新人免费体验包</h2></div>
 <p class="offer">每个主账号一次免费体验额度，领取后有效期1年（官方最新文档口径，以控制台为准）；模型广场勾选领取或首次调用自动领取。额度在主账号维度生效、所有模型共享，不要按每模型叠加估算</p>
 <p class="meta">原价：官方未标现金价值；语言模型、多模态理解模型各100万Tokens，另生视频50积分、混元生3D最高500积分</p>
 <p class="meta dl">截止：2026-12-31（今日内，官方未写具体时分）</p>
 <p class="meta">old_user：每账号每模型仅领一次，已领过不能重复 · region：未核实（常州可正常使用腾讯云，伦敦未核实） · real_name：未核实（本页未写，腾讯云开通类通常需实名） · card_required：未核实（本页未要求） · auto_renew：不会自动续费；免费额度用尽后若已开启后付费将按量计费，未开启则自动停止，建议不要开后付费</p>
 <a class="btn" href="https://cloud.tencent.com/document/product/1823/130053" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card s" data-cat="免费服务器">
+</article><article class="card s" data-cat="免费服务器" data-london="1">
 <div class="head"><span class="badge gS">S</span><h2>Oracle Cloud Free Tier / Always Free</h2></div>
 <p class="offer">US$300额度30天；Always Free无限期：Arm Ampere A1约2 OCPU/12GB、2台AMD微型VM（各1/8 OCPU、1GB）、200GB块存储、10TB/月出站流量</p>
 <p class="meta">原价：US$300试用额度 + Always Free永久免费资源</p>
 <p class="meta dl">截止：永久免费/长期有效（Always Free无截止日）；US$300领取后30天内用完</p>
 <p class="meta">old_user：Always Free免费/付费账号均有，每人限1个账号，老用户不能重复领US$300 · region：中国大陆无OCI home region，建议以英国身份选伦敦区域，home region选定不可改 · real_name：要，联系/账单信息须真实 · card_required：要，需信用卡或类信用卡借记卡验证，不接受虚拟/一次性/预付卡，可能临时授权冻结 · auto_renew：不会自动转付费，30天后继续Always Free；闲置30天+可能暂停/回收实例</p>
 <a class="btn" href="https://www.oracle.com/cloud/free/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card s" data-cat="Steam/Epic免费游戏">
+</article><article class="card s" data-cat="Steam/Epic免费游戏" data-london="1">
 <div class="head"><span class="badge gS">S</span><h2>Another Crab&#x27;s Treasure（Epic Games Store）</h2></div>
 <p class="offer">Epic假日神秘游戏第15款，本体免费领取后永久入库（Windows版）</p>
 <p class="meta">原价：US$29.99</p>
 <p class="meta dl">截止：2027-01-01 00:00（2026-12-31 16:00 UTC）</p>
 <p class="meta">old_user：能领，新老账号均可 · region：据中文来源排除台湾、沙特；中国大陆/英国未见排除，账号地区细则未核实 · real_name：不需要（未核实） · card_required：不需要，0元下单 · auto_renew：不会，永久入库</p>
 <a class="btn" href="https://store.epicgames.com/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card s" data-cat="AI会员">
+</article><article class="card s" data-cat="AI会员" data-london="0">
 <div class="head"><span class="badge gS">S</span><h2>Devin Free with ChatGPT（$200云额度/30天）</h2></div>
 <p class="offer">连接付费ChatGPT订阅（Go/Plus/Pro）得$200 Devin Cloud额度+Devin Bots，30天从兑换起算；GPT模型用量扣自己的ChatGPT套餐。用户已有ChatGPT Plus，正好符合</p>
 <p class="meta">原价：Devin Max US$200/月（额度对标）</p>
 <p class="meta dl">截止：2027-01-03前兑换（官方未注明时区，建议1月2日前）</p>
 <p class="meta">old_user：Devin免费版老用户和新用户可领，付费版用户不在活动内 · region：未注明地区限制（未核实） · real_name：不需要，需连接GitHub账号 · card_required：不需要，官网明示No card needed · auto_renew：不会，额度到期回免费版</p>
 <a class="btn" href="https://app.devin.ai/chatgpt" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card s" data-cat="隐藏优惠兑换码">
+</article><article class="card s" data-cat="隐藏优惠兑换码" data-london="1">
 <div class="head"><span class="badge gS">S</span><h2>国家以旧换新补贴（国补）京东/淘宝天猫</h2></div>
 <p class="offer">家电/电脑一级能效实付15%补贴单件封顶1500元；手机/平板/智能穿戴等数码15%单件封顶500元（数码单件成交价≤6000元）；可与PLUS/88VIP券叠加（先扣券再算补）</p>
 <p class="meta">原价：按实付金额核算</p>
 <p class="meta dl">截止：2026-12-31 24:00（今日截止）</p>
 <p class="meta">old_user：能领（与会员身份无关，同一实名同一品类全年一次） · region：限29省市含江苏，收货地须与领补省份一致；英国不可用 · real_name：要（实名/人脸核验，收货人与实名人一致） · card_required：未核实 · auto_renew：否</p><p class="code">兑换码：<b>京东口令：国补577、国补606；淘宝口令：全民领福利2299（来源为媒体整理的平台口令，非官网网页公布，进APP后以页面为准）</b></p>
 <a class="btn" href="京东APP搜【国补577】/【国补606】，淘宝天猫APP搜【全民领福利2299】（官方APP内入口，无公开网页链接）" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card s" data-cat="免费API和Token额度">
+</article><article class="card s" data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gS">S</span><h2>Adaption Labs新账号1000 Credits（开源模型API/数据集/训练）</h2></div>
 <p class="offer">Google或邮箱注册新账号即得1000 credits，不绑卡、无身份核验；多方12-30实测到账，额度据称不过期、每月另有新增；Free计划限速约25 RPM/25万TPM，产物不可商用、导出默认公开。平台内可调GLM-5.3 Flash、DeepSeek V4.1 Flash、Qwen等，OpenAI兼容API</p>
 <p class="meta">原价：1000 credits（第三方称1 credit=$1，官网未公开定价，不按$1000标价）</p>
 <p class="meta dl">截止：未公布截止（随时可能停发，尽早领）</p>
 <p class="meta">old_user：不能，仅新账号 · region：官网未声明地区限制，常州直连未核实，伦敦可用 · real_name：不需要（多方实测无KYC） · card_required：不需要 · auto_renew：不会，无卡在档；额度用完即停（未核实）</p>
 <a class="btn" href="https://adaptionlabs.ai" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>Epochal搜索API每月$10免费额度</h2></div>
 <p class="offer">每个个人账号每月$10免费额度，不结转；另有免账号托管MCP每天200次实时请求。额度用完返回402报错，不自动扣费</p>
 <p class="meta">原价：$10/月额度（Live Search $5/千次，约2000次搜索）</p>
 <p class="meta dl">截止：长期有效，官网未公布截止日</p>
 <p class="meta">old_user：能领，每个个人账号每月发放 · region：官网未列地区限制，常州直连可用性未核实，伦敦可用 · real_name：未核实 · card_required：不需要，官网明示No card needed · auto_renew：不会，用完报错等下月额度或自行加卡</p>
 <a class="btn" href="https://epochal.com/pricing" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>微信小程序成长计划二期/三期 AI资源包</h2></div>
 <p class="offer">二期报名至2026-12-31；三期2027-01-01至06-30文本/生图额度不变并新增视频14亿Token（需在计划页单独领取）。一个小程序账号只能参加一次，没领过二期的等三期更划算。AI资源包申请成功起6个月有效；无云开发环境另送6个月个人版环境（以官方页为准）</p>
 <p class="meta">原价：官方未标现金价；文本10亿Token+生图10万张，三期另加视频14亿Token</p>
 <p class="meta dl">截止：二期2026-12-31；三期2027-06-30（建议等三期）</p>
 <p class="meta">old_user：每个小程序账号限参加一次，已领二期不能再领三期 · region：中国大陆小程序主体，常州可领；伦敦/海外主体未核实 · real_name：要，小程序主体/微信实名 · card_required：未核实（官方文档未明示） · auto_renew：无订阅续费；文本额度用完改扣云开发套餐，生图/视频额度套餐不抵扣</p>
 <a class="btn" href="https://docs.cloudbase.net/en/ai/ai-inspire-plan" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="0">
 <div class="head"><span class="badge gA">A</span><h2>七牛云 Conatus Free 每日1亿Token</h2></div>
 <p class="offer">实名认证后每日免费1亿Token（qiniu/conatus-free，1M上下文/128K输出，支持工具调用），每日00:00重置不结转；单笔充值&gt;100元升每日10亿（不建议为额度充值）。原定12-31结束，官网已延至2027-01-31</p>
 <p class="meta">原价：官方未标价；每日1亿Token（输入+输出，缓存命中也计）</p>
 <p class="meta dl">截止：2027-01-31 23:59（北京时间，官网2026-12-31复核）</p>
 <p class="meta">old_user：能领，已实名账号即可，未受风控限制 · region：中国平台，常州可领；海外实名未核实 · real_name：要，未实名额度为0 · card_required：不需要（免费档） · auto_renew：不会，额度用尽直接报错，不扣余额、不转付费</p>
 <a class="btn" href="https://www.qiniu.com/ai/free-models/conatus-2026" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>国家超算互联网 SCNet 新客免费1000万Tokens</h2></div>
 <p class="offer">新注册用户注册即领10,000,000 Tokens（GLM-5.3-Flash，1024K上下文），实时到账，30天有效，每账号限1次，先到先得</p>
 <p class="meta">原价：官方同页GLM-5.3-Flash 5000万量包原价¥17，推算1000万约值¥3.4（推算值）</p>
 <p class="meta dl">截止：2027-02-28 23:59（官网活动期2026-08-13至2027-02-28，第三方写的12-31截止已过时）</p>
 <p class="meta">old_user：不能，仅活动期间首次注册新用户，按手机号/身份证/支付账号/邮箱/设备/IP判同人 · region：中国平台，常州可领；伦敦/海外证件未核实 · real_name：未核实（规则以身份证判同人，本页未明示） · card_required：未核实（免费档本页未要求） · auto_renew：无订阅续费，但赠送额度用完后自动扣减现金余额，账户别留大额余额</p>
 <a class="btn" href="https://www.scnet.cn/home/subject/maas/index.html" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>阿里云百炼新人免费额度</h2></div>
 <p class="offer">首次开通百炼自动发放各模型新人免费额度，有效期90天，仅华北2（北京）地域模型，仅抵扣实时推理</p>
 <p class="meta">原价：每模型独立额度通常100万Token不可跨模型合并，单模型价值约¥10-30量级</p>
 <p class="meta dl">截止：长期有效（官方未公布结束日）；额度本身90天过期不补发</p>
 <p class="meta">old_user：已开通百炼/同一实名主体领过不能再领 · region：仅北京地域模型有额度，常州调用无碍，伦敦延迟/可用性未核实 · real_name：要，未完成实名认证不发放 · card_required：未核实（官方未要求绑卡） · auto_renew：无订阅，但额度用完默认自动转按量付费可能欠费，务必开启「免费额度用完即停」（默认关闭）</p>
 <a class="btn" href="https://help.aliyun.com/zh/model-studio/new-free-quota" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费服务器">
+</article><article class="card " data-cat="免费服务器" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>AWS Free Tier（Free plan）</h2></div>
 <p class="offer">新账号立即US$100，探索EC2等服务再赚最高US$100；Free plan最长6个月、90+服务含EC2；另30+服务Always Free月额度（无永久免费VM）</p>
 <p class="meta">原价：最高US$200额度</p>
 <p class="meta dl">截止：长期有效，无公开领取截止日；开通后6个月或额度用完先到自动关闭</p>
 <p class="meta">old_user：不能，仅新AWS客户 · region：额度不适用于GovCloud及中国（北京）区域，英国账号/伦敦区域可用，常州走中国区领不了 · real_name：未核实（需账号验证） · card_required：多数新客户不需付款方式，部分情况需验证、可能US$1临时冻结3-5天 · auto_renew：不会，Free plan到期自动关闭，不转Paid不收费</p>
 <a class="btn" href="https://aws.amazon.com/free/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费服务器">
+</article><article class="card " data-cat="免费服务器" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>Google Cloud Free Trial + Free Tier（e2-micro）</h2></div>
 <p class="offer">US$300额度90天；Free Tier每月1台非抢占e2-micro（仅us-west1/us-central1/us-east1）、30GB标准持久盘、1GB北美出站流量</p>
 <p class="meta">原价：US$300 Welcome credit + e2-micro免费VM</p>
 <p class="meta dl">截止：长期有效；US$300领取后90天到期，Free Tier无结束日</p>
 <p class="meta">old_user：US$300不能（从未付费使用且未领过试用）；Free Tier老用户可用 · region：免费VM仅美国三区，伦敦部署美国延迟较高；大陆领取/付款资格未核实，建议英国账单地址 · real_name：要，身份+付款验证 · card_required：要，需信用卡/付款方式，US$0-1临时授权冻结 · auto_renew：不会自动扣费，不升级Paid则试用结束关闭；IPv4等附加项可能收费（未核实）</p>
 <a class="btn" href="https://cloud.google.com/free" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费域名和网站托管">
+</article><article class="card " data-cat="免费域名和网站托管" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>Cloudflare Pages 免费层</h2></div>
 <p class="offer">静态资产请求免费不限量、500次构建/月、100个项目/账号、100个自定义域名/项目、单站20000文件、单文件25MiB</p>
 <p class="meta">原价：永久免费层</p>
 <p class="meta dl">截止：永久免费层/长期有效，无截止日期</p>
 <p class="meta">old_user：能领 · region：官网未核实地区限制，常州/伦敦均可，国内直连*.pages.dev可能不稳定，建议绑自有域名 · real_name：未核实 · card_required：未核实（免费层未见要求） · auto_renew：不会，超额以限额为主</p>
 <a class="btn" href="https://pages.cloudflare.com" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费域名和网站托管">
+</article><article class="card " data-cat="免费域名和网站托管" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>Vercel Hobby 免费层</h2></div>
 <p class="offer">100GB Fast Data Transfer/月、100万CDN请求/月、100万函数调用/月、200个项目、50个域名/项目</p>
 <p class="meta">原价：$0/月（Pro $20/月）</p>
 <p class="meta dl">截止：永久免费层/长期有效，无截止日期</p>
 <p class="meta">old_user：能领 · region：官网未核实地区限制，常州/伦敦均可 · real_name：未核实 · card_required：官网称免费计划无需添加付款方式 · auto_renew：不会，超额暂停；重要限制：仅限个人非商业用途，挂广告/付费转化有封停风险</p>
 <a class="btn" href="https://vercel.com/pricing" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="正版软件授权">
+</article><article class="card " data-cat="正版软件授权" data-london="0">
 <div class="head"><span class="badge gA">A</span><h2>AOMEI圣诞嘉年华21款正版软件包</h2></div>
 <p class="offer">21款备份/分区/恢复/优化/AI修图工具免费授权，期限1个月到终身（本版本）不等；Ashampoo Snap 17须2026-12-31前激活</p>
 <p class="meta">原价：合计约US$1,212.98（官方目录价总和）</p>
 <p class="meta dl">截止：2027-01-08（Snap 17为2026-12-31）</p>
 <p class="meta">old_user：能领 · region：未见地区限制（未核实） · real_name：不需要 · card_required：不需要，部分工具激活需免费厂商账号邮箱 · auto_renew：不会，个人非商用</p>
 <a class="btn" href="https://apps.aomeitech.com/giveaway-now" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="正版软件授权">
+</article><article class="card " data-cat="正版软件授权" data-london="0">
 <div class="head"><span class="badge gA">A</span><h2>RecoveryFox AI等WonderFox圣诞赠送（第二轮3款）</h2></div>
 <p class="offer">第二轮可领RecoveryFox AI、WonderFox DVD Ripper Pro、Photo Watermark，各1年免费授权含期内更新（无技术支持，限1台PC，Windows）</p>
 <p class="meta">原价：RecoveryFox AI US$89.95/年；DVD Ripper Pro US$29.95/年；Photo Watermark终身US$29.90</p>
 <p class="meta dl">截止：2027-01-04前领取并激活</p>
 <p class="meta">old_user：能领 · region：未见地区限制（未核实） · real_name：不需要，需填邮箱收激活码 · card_required：不需要 · auto_renew：不会，到期后需付费续用</p>
 <a class="btn" href="https://wonderfoxrecovery.com/christmas" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="AI会员">
+</article><article class="card " data-cat="AI会员" data-london="0">
 <div class="head"><span class="badge gA">A</span><h2>Replit Pro免费2个月</h2></div>
 <p class="offer">活动期内用合格企业域名工作邮箱新注册并验证，得2个月Replit Pro（多Agent任务、共享额度池）</p>
 <p class="meta">原价：US$100/月</p>
 <p class="meta dl">截止：2027-01-01 15:59（2026-12-31 23:59 PST）</p>
 <p class="meta">old_user：不能，仅新注册；个人邮箱、已绑付费订阅邮箱不符合 · region：未列地区名单，违规地区除外（未核实） · real_name：不需要，需企业邮箱验证 · card_required：不需要，官网明示No credit card required · auto_renew：未核实（官网未说明2个月后处理，无卡在档）</p>
 <a class="btn" href="https://replit.com/holiday-promo-2026" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>网易云音乐鸿蒙专属年终福利季</h2></div>
 <p class="offer">付费黑胶VIP免费升级SVIP 30天；非会员畅听会员歌曲30天；鸿蒙手表端扫码登录领1个月手表VIP；权益从首次参与日起算30天</p>
 <p class="meta">原价：黑胶SVIP月费（未核实具体价）</p>
 <p class="meta dl">截止：2026-12-31（今日截止，具体时点未核实）</p>
 <p class="meta">old_user：能领（正是给现有付费黑胶VIP的升级权益） · region：中国大陆鸿蒙设备用户；英国未核实 · real_name：未核实 · card_required：否（免绑卡、免实名，12月30日复核口径） · auto_renew：未核实（报道未提自动续费）</p>
 <a class="btn" href="网易云音乐鸿蒙版APP首页顶部「免费听」/「福利」专区（官方APP内入口）" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="隐藏优惠兑换码">
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="0">
 <div class="head"><span class="badge gA">A</span><h2>美团外卖「每日大咖」大牌咖啡天天5折起</h2></div>
 <p class="offer">会场5折起；签到第1天最高15元咖啡神券、第2天16元、连签3天17元（券有效期1天/3小时，随机性以页面为准）</p>
 <p class="meta">原价：咖啡原价视门店</p>
 <p class="meta dl">截止：2026-12-31（今日结束）</p>
 <p class="meta">old_user：能领（未限定新用户） · region：全国仅部分城市，常州是否覆盖未核实 · real_name：未核实 · card_required：否 · auto_renew：否</p><p class="code">兑换码：<b>美团APP搜【每日大咖】（美团官方活动页公布）</b></p>
 <a class="btn" href="https://source.meituan.com/food-delivery/daily-bigcoffee-5zhe" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="隐藏优惠兑换码">
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>adidas UK 官网清仓额外最高25% off</h2></div>
 <p class="offer">指定清仓款在折扣价基础上最高再享25% off（官网商品页标注Up to 25% off，不可与其它促销叠加；是否需输码未核实，以结算页为准）</p>
 <p class="meta">原价：示例：Samba XLG £70→£49（-30%）</p>
 <p class="meta dl">截止：2027-01-25（英国时间，官网标注valid until 25/01/2027）</p>
 <p class="meta">old_user：能领（未限定新用户） · region：英国站，伦敦可下单配送 · real_name：否 · card_required：下单付款需支付方式（非绑卡订阅） · auto_renew：否</p>
 <a class="btn" href="https://www.adidas.co.uk/samba-xlg-shoes/JH6517.html" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>Xbox Game Pass Ultimate 14天£1试用（英国）</h2></div>
 <p class="offer">首14天£1，含400+游戏、EA Play、Ubisoft+ Classics、云游戏15小时/月（试用期部分权益如Fortnite Crew不含）</p>
 <p class="meta">原价：£16.99/月</p>
 <p class="meta dl">截止：限时促销，未公布截止（官网标注limited time）</p>
 <p class="meta">old_user：仅新订阅者/符合资格账号，登录后看个人资格，老用户大概率领不了 · region：英国区账号 · real_name：否 · card_required：要有效支付方式 · auto_renew：是（14天后按£16.99/月自动续费，不取消持续扣费）</p>
 <a class="btn" href="https://www.xbox.com/en-GB/games/store/p/cfq7ttc0khs0" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>System Duo免费API Key（每日最高100亿Token）</h2></div>
 <p class="offer">免注册一键生成免费Key（只显示一次），OpenAI/Anthropic兼容，vllm-sr/auto自动路由至Qwen4 35B A3B、Muse Glimmer 1.5 30B等开源模型；另有System One决策API</p>
 <p class="meta">原价：官方未标价；每Key每日最高200万请求/100亿Token，720 RPM、3000万TPM、并发16，00:00 UTC重置</p>
 <p class="meta dl">截止：未公布截止（限额可能随时调整）</p>
 <p class="meta">old_user：能领，免账号 · region：官网未声明地区限制，常州直连未核实，伦敦可用 · real_name：不需要，年满18岁 · card_required：不需要 · auto_renew：不会</p>
 <a class="btn" href="https://app.vllm-sr.ai/keys" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费域名和网站托管">
+</article><article class="card " data-cat="免费域名和网站托管" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>腾讯EdgeOne免费套餐（不限流量CDN+DDoS+SSL）</h2></div>
 <p class="offer">登录EdgeOne主账号在活动页开通免费套餐，开通后长期有效、超额不收费（限量内测、公平使用，视频/大文件分发不支持）</p>
 <p class="meta">原价：官方未标价；不限量CDN流量与DDoS防护、通用SSL、5条自定义WAF、1条限流、边缘函数/Pages</p>
 <p class="meta dl">截止：2026-12-31（今日截止，具体时分未核实；开通后长期有效）</p>
 <p class="meta">old_user：能领，仅主账号，子账号/协作者不可；兑换码+活动合计每人最多5个免费套餐 · region：全球活动，常州/伦敦均可（大陆加速为卖点） · real_name：未核实（需腾讯云/EdgeOne账号） · card_required：未核实（活动页未要求） · auto_renew：不会，免费套餐超额停服不扣费</p>
 <a class="btn" href="https://edgeone.ai/zh/get-free-plan" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="Steam/Epic免费游戏">
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>Anna&#x27;s Quest（GOG版）</h2></div>
 <p class="offer">GOG冬季促销赠送（非Steam/Epic），首页横幅点Add to Library免费入库，DRM-free永久保留；商品页仍显示促销价，不要在商品页买</p>
 <p class="meta">原价：US$19.99</p>
 <p class="meta dl">截止：2027-01-02 22:00（北京时间；14:00 UTC）</p>
 <p class="meta">old_user：能领，新老账号均可 · region：未见地区排除（未核实），常州/伦敦均应可领 · real_name：不需要 · card_required：不需要 · auto_renew：不会</p>
 <a class="btn" href="https://www.gog.com/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="正版软件授权">
+</article><article class="card " data-cat="正版软件授权" data-london="1">
 <div class="head"><span class="badge gA">A</span><h2>Three Routes: Running Planner — Lifetime Pro</h2></div>
 <p class="offer">App内领取终身Pro（无限路线搜索/保存、全部地图图层），领后永久有效；实际在App Store下载App后于App内领取</p>
 <p class="meta">原价：£39.99（英国终身价，2027-01-01起执行）</p>
 <p class="meta dl">截止：2026-12-31（官方未注明时刻与时区，今天内尽快）</p>
 <p class="meta">old_user：能领（未核实） · region：英国开发者，伦敦大概率可领；中国区App Store是否上架未核实 · real_name：不需要，开发者称无账号无广告 · card_required：未核实——内购显示$0.00，确认前核对金额为0，非0不要确认 · auto_renew：不会，终身买断非订阅</p>
 <a class="btn" href="https://goodfive.co.uk/apps/three-routes/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="AI会员">
+</article><article class="card " data-cat="免费API和Token额度" data-london="0">
+<div class="head"><span class="badge gA">A</span><h2>Rime Free（语音AI API）</h2></div>
+<p class="offer">免费档每月$50用量额度，月月续发不结转，覆盖Prism/Mist v3/Coda v2/Rime STT全部模型</p>
+<p class="meta">原价：Flex按量计费（Mist v3 $0.03/分钟起）</p>
+<p class="meta dl">截止：长期免费档，官网未公布截止</p>
+<p class="meta">old_user：新老账户均可 · region：官网未声明地区限制 · real_name：未核实 · card_required：否，官网明示No card required · auto_renew：否，超额需主动升Flex</p>
+<a class="btn" href="https://www.rime.ai/pricing" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="免费API和Token额度" data-london="0">
+<div class="head"><span class="badge gA">A</span><h2>Databricks Trial</h2></div>
+<p class="offer">免费试用最高$400 credits，4周全平台权限，可调Foundation Model APIs</p>
+<p class="meta">原价：按量付费（平台+模型API）</p>
+<p class="meta dl">截止：官网未公布活动截止；credits激活后28天有效</p>
+<p class="meta">old_user：新用户试用 · region：官网未声明地区限制 · real_name：未核实 · card_required：否，官网明示No credit card required · auto_renew：官网直开到期停用不扣费；经AWS Marketplace开通会自动转按量付费，勿走该路径</p>
+<a class="btn" href="https://www.databricks.com/try-databricks" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="1">
+<div class="head"><span class="badge gA">A</span><h2>PureGym 免费3日健身通票（英国）</h2></div>
+<p class="offer">3天免费通票，含无限团课，可延迟最多7天开始</p>
+<p class="meta">原价：未核实（按所选健身房3日通票价）</p>
+<p class="meta dl">截止：2026-12-31 23:59 GMT前领取（伦敦今日截止）</p>
+<p class="meta">old_user：未核实，每人限1张 · region：英国参与门店；伦敦Eltham、Hackney Central、Sidcup等除外 · real_name：未核实，需填个人资料 · card_required：否，官方条款称无需付款资料 · auto_renew：否</p><p class="code">兑换码：<b>FREEPASS</b></p>
+<a class="btn" href="https://edit.puregym.com/freepass/" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="AI会员" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Hive云端编程Agent最高$20额度</h2></div>
 <p class="offer">Google/GitHub登录得$5，完成前15个引导任务各得$1，最高$20，额度永不过期；仅限Hive内托管模型，每天最多用$5、每周最多5个新会话。早期预览期Hive本身免费</p>
 <p class="meta">原价：最高$20 Hive credits（$5起步+完成15个任务各$1）</p>
 <p class="meta dl">截止：未公布截止（早期预览期）</p>
 <p class="meta">old_user：每人一次，同邮箱/GitHub第二账号不重复发 · region：官网未列地区限制，常州直连未核实，伦敦可用 · real_name：不需要，需Google/GitHub登录，年满18岁 · card_required：不需要 · auto_renew：不会，预览期后远程Agent计划$20/月并提前通知，本地运行保持免费</p>
 <a class="btn" href="https://hive.codes" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>移动云 MoMA 新用户2500万Tokens</h2></div>
 <p class="offer">新用户在MoMA控制台模型广场领取2500万Tokens，仅部分自营模型，限流3000 Tokens/分钟，同一身份限一次。领取后30天与活动截止先到即失效——今天领可用窗口极短</p>
 <p class="meta">原价：官方未标现金价值；2500万Tokens</p>
 <p class="meta dl">截止：2026-12-31（今日截止，具体时分未核实）</p>
 <p class="meta">old_user：不能，仅未领过的新用户，同一身份一次 · region：中国移动云，常州可领；伦敦未核实 · real_name：要，移动云实名+手机号 · card_required：未核实（第三方称不绑卡，官方页未直接核） · auto_renew：未核实；不在免费名单的模型照常计费，调用前确认模型标签</p>
 <a class="btn" href="https://ecloud.10086.cn/op-help-center/doc/article/92837" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Amazon Music Unlimited 英国3个月免费</h2></div>
 <p class="offer">英国新订阅者3个月免费Music Unlimited，含无损/空间音频及每月1本Audible有声书</p>
 <p class="meta">原价：非Prime £12.99/月、Prime £11.99/月</p>
 <p class="meta dl">截止：2027-01-11 16:00 GMT前开通</p>
 <p class="meta">old_user：不能，曾免费试用/付费过Amazon Music Unlimited者不符合 · region：英国amazon.co.uk账号，伦敦可领 · real_name：否 · card_required：要有效付款卡 · auto_renew：是，免费期后自动续费需手动取消</p>
 <a class="btn" href="https://www.amazon.co.uk/gp/dmusic/promotions/AmazonMusicUnlimited" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Cloudflare Workers AI 每日免费10000 Neurons</h2></div>
 <p class="offer">Workers Free/Paid计划均含每日10000 Neurons免费推理额度，Free计划超额直接报错</p>
 <p class="meta">原价：官方定价$0.011/1000 Neurons，免费额度约值$0.11/天，每日00:00 UTC（北京时间08:00）重置</p>
 <p class="meta dl">截止：永久免费层/长期有效，无截止日</p>
 <p class="meta">old_user：能，任何人/现有账号均可 · region：官方未限制，伦敦可用，常州直连可用性未核实 · real_name：未核实 · card_required：未核实（Free计划本页未要求） · auto_renew：Free计划超额停服不扣费，升级Paid后超额按量计费</p>
 <a class="btn" href="https://developers.cloudflare.com/workers-ai/platform/pricing/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费服务器">
+</article><article class="card " data-cat="免费服务器" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Microsoft Azure Free Account</h2></div>
 <p class="offer">US$200额度30天；新客户12个月免费月额度含B1s、B2pts v2（Arm）、B2ats v2各750小时/月VM</p>
 <p class="meta">原价：US$200额度 + 12个月免费服务</p>
 <p class="meta dl">截止：长期有效；额度30天，12个月免费服务自开户起12个月</p>
 <p class="meta">old_user：不能，每位新客户限1个免费账号+US$200 · region：不含Azure China，英国可用，常州走Azure China领不了，需英国账单地址 · real_name：要，手机号+Microsoft/GitHub账号验证 · card_required：要，信用卡或非预付借记卡，约US$1临时授权 · auto_renew：⚠️绑卡陷阱：必须30天内转Pay As You Go才能继续12个月免费服务，转后超额及12个月后继续运行按量扣费</p>
 <a class="btn" href="https://azure.microsoft.com/en-us/pricing/purchase-options/azure-account" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费服务器">
+</article><article class="card " data-cat="免费服务器" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>阿里云免费试用（ECS云服务器）</h2></div>
 <p class="offer">ECS试用额度3个月内抵扣实例+系统盘，个人每小时抵扣上限0.833元、最高4核8GiB、每月20GB内地+200GB非内地流量；约360小时连续运行，非真免费3个月</p>
 <p class="meta">原价：个人新用户300元额度（企业660元）</p>
 <p class="meta dl">截止：长期有效试用；额度领取后3个月有效（以试用中心卡片实时规则为准，领取前复核）</p>
 <p class="meta">old_user：不能，须产品新用户，同人限1次 · region：常州可领，试用地域含杭州等7地 · real_name：要，个人/企业实名认证且账号无欠费 · card_required：未核实 · auto_renew：⚠️扣费风险高：按量付费，额度耗尽/到期不自动释放，继续运行从账户扣费，须手动释放（仅停止仍计费）；不支持ICP备案</p>
 <a class="btn" href="https://free.aliyun.com" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费域名和网站托管">
+</article><article class="card " data-cat="免费域名和网站托管" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Northwest Registered Agent 首个域名免费</h2></div>
 <p class="offer">1个首域名，优先选续费不超过$25的.com</p>
 <p class="meta">原价：首个域名最高免$25，含WHOIS隐私，留在Northwest期间续费亦由其承担</p>
 <p class="meta dl">截止：长期有效，官网未公布截止日期</p>
 <p class="meta">old_user：仅首个域名，老账号已领过能否再领未核实 · region：未核实，常州/伦敦资格未明示，论坛反馈风控严、可能要求手机号验证 · real_name：未核实，可能触发身份/联系方式验证，3天内未验证有回收风险（论坛反馈） · card_required：⚠️绑卡陷阱：官网未明示，多名用户反馈结账需绑卡验证 · auto_renew：免费续费以域名留在Northwest为条件，转出失效；是否自动扣费未核实</p>
 <a class="btn" href="https://www.northwestregisteredagent.com/domains" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="Steam/Epic免费游戏">
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>I Missed the Apocalypse（Steam）</h2></div>
 <p class="offer">转付费前加入Steam库即永久保留含后续更新；基地建造生存，仅英文，需另注册Bork One账号游玩</p>
 <p class="meta">原价：€4.99（2027-01-12转付费价）</p>
 <p class="meta dl">截止：2027-01-12转付费（官方未公布时刻，建议1月11日前领）</p>
 <p class="meta">old_user：能领 · region：未见地区限制（未核实） · real_name：不需要 · card_required：不需要 · auto_renew：不会</p>
 <a class="btn" href="https://store.steampowered.com/app/4901850/I_Missed_the_Apocalypse/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="正版软件授权">
+</article><article class="card " data-cat="正版软件授权" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>CRLFF Digital QR-250复古数字混响插件</h2></div>
 <p class="offer">完整永久授权免费注册领取，1授权装3台电脑，Win/Mac/Linux</p>
 <p class="meta">原价：US$99</p>
 <p class="meta dl">截止：2027-01-15（官方未注明时区）</p>
 <p class="meta">old_user：能领 · region：未见地区限制（未核实） · real_name：不需要，需邮箱收下载链接与授权码 · card_required：不需要 · auto_renew：不会，永久授权</p>
 <a class="btn" href="https://www.crlffdigital.com/qr-250.html" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="正版软件授权">
+</article><article class="card " data-cat="正版软件授权" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>Morphoice Polymorph合成器插件</h2></div>
 <p class="offer">年内免费取得永久许可证（3台激活），本体官网下载、许可证经官方Gumroad以€0下单</p>
 <p class="meta">原价：€49（2027-01-01起）</p>
 <p class="meta dl">截止：2026-12-31（结束时刻与时区未核实，今天内尽快）</p>
 <p class="meta">old_user：能领 · region：未见地区限制（未核实） · real_name：不需要，需邮箱收序列号 · card_required：不需要，Gumroad金额填0确认总额为0 · auto_renew：不会</p>
 <a class="btn" href="https://www.morphoice.com" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="AI会员">
+</article><article class="card " data-cat="AI会员" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Google AI Plus学生免费12个月（英国）</h2></div>
 <p class="offer">英国高校学生免费12个月Google AI Plus（Gemini额度2倍、400GB存储、视频生成），新用户及2025年AI Pro试用已过期者可领</p>
 <p class="meta">原价：£4.49/月（英国）</p>
 <p class="meta dl">截止：2026-12-31（官方未注明时区，今天截止）</p>
 <p class="meta">old_user：新用户或旧试用已过期学生可领；家庭组成员不可 · region：限英国等支持地区高校在读学生，中国大陆不在支持名单；需SheerID学生认证 · real_name：需学生身份认证（SheerID），年满18岁 · card_required：需要添加付款方式 · auto_renew：会，免费年后按£4.49/月自动续费，不取消就扣费</p>
 <a class="btn" href="https://one.google.com/ai-student" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>京东PLUS会员超级补贴跨年档</h2></div>
 <p class="offer">PLUS专属基础补贴券包一键领（常见档满199减20/满500减65/满1600减160，随批次调整）+数码家电美妆等品类加码券；部分商品会员95折</p>
 <p class="meta">原价：券包面额以页面为准</p>
 <p class="meta dl">截止：2026年12月下旬至2027年1月分批放券，具体批次截止未核实</p>
 <p class="meta">old_user：能领（限正式PLUS会员，用户已是PLUS） · region：中国大陆 · real_name：未核实 · card_required：否 · auto_renew：否</p><p class="code">兑换码：<b>京东口令：会员555（来源为媒体攻略，非官网网页公布，进APP以页面为准）</b></p>
 <a class="btn" href="京东APP搜【会员555】（官方APP内会场）" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>B站「最美的夜」跨年晚会翻篇抽卡</h2></div>
 <p class="offer">12月25日至1月1日每日任务抽卡，集齐卡片有机会解锁会员卡、周边、签名照；晚会12月31日19:30播出</p>
 <p class="meta">原价：大会员卡等奖品价值未核实</p>
 <p class="meta dl">截止：2027-01-01（具体时点未核实）</p>
 <p class="meta">old_user：能参与（未限定新用户） · region：中国大陆（海外观看限制未核实） · real_name：未核实 · card_required：否 · auto_renew：否</p>
 <a class="btn" href="http://t.cn/AX8PNbH1" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="隐藏优惠兑换码">
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>UNIQLO UK 会员欢迎券包最高£30</h2></div>
 <p class="offer">下载APP £10 off满£100；创建账号 £10 off满£100；生日 £5 off满£50；订阅newsletter £5 off满£50；四券须分四单使用、不可叠加</p>
 <p class="meta">原价：四张券合计最高£30</p>
 <p class="meta dl">截止：未公布截止（官网现行政策，以官网为准）</p>
 <p class="meta">old_user：部分能领（生日/newsletter券老用户可得；APP/建号券限新用户） · region：英国（uniqlo.com/uk及英国门店） · real_name：否 · card_required：否 · auto_renew：否</p><p class="code">兑换码：<b>注册/下载后发券，无公开码（官网公布）</b></p>
 <a class="btn" href="https://www.uniqlo.com/uk/en/special-feature/welcome" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="隐藏优惠兑换码">
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>ASOS UK 学生折扣10% off</h2></div>
 <p class="offer">学生验证后得专属码，10% off（官网称全年有效、毕业前可用；每月折后消费上限等细则以官网T&amp;Cs为准）</p>
 <p class="meta">原价：正价商品9折</p>
 <p class="meta dl">截止：未公布截止（官网现行政策）</p>
 <p class="meta">old_user：ASOS老用户可领，但必须是在读学生（16岁以上全/兼职教育） · region：英国等指定国家 · real_name：要学生身份验证（SheerID） · card_required：否 · auto_renew：否</p><p class="code">兑换码：<b>SheerID/UNiDAYS/Student Beans验证后发个人码（官网公布流程）</b></p>
 <a class="btn" href="https://www.asos.com/student-validation" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Amazon Prime UK 30天免费试用</h2></div>
 <p class="offer">新会员30天免费Prime（配送、Prime Video、Prime Music、Prime Gaming）；Prime会员另有Audible试用2个credit、ODEON 2张票£10/月等附带权益（以官网为准）；英国高校学生及18-24岁为6个月免费试用，之后£4.49/月（身份验证）</p>
 <p class="meta">原价：£8.99/月或£95/年</p>
 <p class="meta dl">截止：未公布截止（官网现行政策）</p>
 <p class="meta">old_user：仅限新会员（官网明示new members） · region：英国 · real_name：否 · card_required：要有效信用卡（预付卡不可） · auto_renew：是（试用结束自动转付费）</p>
 <a class="btn" href="https://www.amazon.co.uk/amazonprime?primeCampaignId=studentWlpPrimeRedir" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费API和Token额度">
+</article><article class="card " data-cat="免费API和Token额度" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Blockworks数据API/MCP $100免费额度</h2></div>
 <p class="offer">注册/登录后领取$100额度，可接Claude/ChatGPT/Cursor的MCP或REST API，领取后30天过期，用完提示联系销售、不自动扣费</p>
 <p class="meta">原价：$100（10,000 credits，加密协议收入/稳定币/募资/解锁数据）</p>
 <p class="meta dl">截止：未公布领取截止；额度领取后30天过期（建议要用时再领）</p>
 <p class="meta">old_user：新注册及现有免费用户可领，每账号一次；已有API付费客户无变化 · region：官网未声明地区限制，常州/伦敦未核实 · real_name：未核实（Google登录即可） · card_required：不需要，官网明示No card, no auto-renew · auto_renew：不会</p>
 <a class="btn" href="https://app.blockworks.com/claim" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费域名和网站托管">
+</article><article class="card " data-cat="免费域名和网站托管" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>BotKeep Christmas Free托管3个月</h2></div>
 <p class="offer">已验证的免费账号兑换码得3个月托管（Discord bot/小应用/网站），自兑换日起算，欧洲节点免费</p>
 <p class="meta">原价：官方未标价；3个服务槽位共用1.5GB RAM/1 vCore/1GB存储</p>
 <p class="meta dl">截止：2027-01-02 08:00（北京时间；01:00 CET）或1万名额领完</p>
 <p class="meta">old_user：能领，新老免费账号均可，每账号一次 · region：官网未声明地区限制，伦敦可用，常州直连未核实 · real_name：不需要，需邮箱验证 · card_required：不需要 · auto_renew：不会，3个月后停服除非付费</p><p class="code">兑换码：<b>CHRISTMAS2026</b></p>
 <a class="btn" href="https://botkeep.cloud/christmas-free" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费服务器">
+</article><article class="card " data-cat="免费服务器" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Render假期$15云额度（GITPUSH2027）</h2></div>
 <p class="offer">新工作区或免费档工作区在Dashboard&gt;Billing&gt;Credit Balance输码得$15，兑换后2个月过期，名额有限、每人一次</p>
 <p class="meta">原价：$15额度（可抵付费Web服务$7/月+Postgres$6/月约一个月）</p>
 <p class="meta dl">截止：2027-01-03 15:59（北京时间；2027-01-02 23:59 PT）</p>
 <p class="meta">old_user：新工作区或曾为免费档的工作区可领 · region：官网未公布国家名单，伦敦可用，常州未核实 · real_name：未核实 · card_required：要，必须先添加付款方式才能兑换 · auto_renew：超额或额度过期后继续运行按量扣卡，须设提醒关停</p><p class="code">兑换码：<b>GITPUSH2027</b></p>
 <a class="btn" href="https://render.com/blog/git-push-into-2027" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="免费域名和网站托管">
+</article><article class="card " data-cat="免费域名和网站托管" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>Names.co.uk首个.co.uk域名免费1年</h2></div>
 <p class="offer">单个.co.uk域名首年免费、无需搭售托管；续费按标准价（约£13.99/年）</p>
 <p class="meta">原价：£13.99/年（官网划线价，未税口径未核实）</p>
 <p class="meta dl">截止：限时活动，官网未公布截止（可随时撤回）</p>
 <p class="meta">old_user：已兑换过免费域名优惠者不可再用；新客户口径以结账页为准 · region：英国注册商，.co.uk全球可注册，伦敦可领；常州注册未核实 · real_name：需填注册联系人信息（Nominet规则） · card_required：未核实（结账总额非£0.00立即停手） · auto_renew：未核实，注册时确认并关闭自动续费</p>
 <a class="btn" href="https://www.names.co.uk/domain-names/get-free-domain-names" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="隐藏优惠兑换码">
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>常州「常宝嗨购消费券」</h2></div>
 <p class="offer">三档满100减20/满100减30/满100减50，单用户限领1张，先到先得；12月30日16:00起抢券，12月31日至2027年1月10日23:59:59使用，参与商家以活动专区名单为准</p>
 <p class="meta">原价：满100元可用</p>
 <p class="meta dl">截止：抢券2026-12-30 16:00起领完即止（是否还有余量未核实）；使用至2027-01-10 23:59:59</p>
 <p class="meta">old_user：能领，未限定新用户 · region：江苏常州参与商家，伦敦不可用 · real_name：同一身份证号/手机号/银行卡号/设备限1张（疑似需实名，细节未核实） · card_required：未核实 · auto_renew：否</p>
 <a class="btn" href="未核实（领取入口在常州官方发布图文内，须在常州官方渠道/活动专区核对入口后再领，勿用第三方链接）" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="隐藏优惠兑换码">
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="1">
 <div class="head"><span class="badge gB">B</span><h2>ASOS UK Winter Sale（最高60% off，部分款码DEAL再减）</h2></div>
 <p class="offer">男女装/美妆/配饰最高60% off；官网商品页部分款标注-15%/-20% with code: DEAL（适用范围与截止未核实，下单前看商品页标注）</p>
 <p class="meta">原价：视商品</p>
 <p class="meta dl">截止：第三方称2027-01-04 08:00结束（官网未直接核）；DEAL码截止未核实</p>
 <p class="meta">old_user：能领 · region：英国站，伦敦可下单 · real_name：否 · card_required：下单付款需支付方式（非绑卡订阅） · auto_renew：否</p><p class="code">兑换码：<b>DEAL（官网商品页标注，未核实适用范围）</b></p>
 <a class="btn" href="https://www.asos.com/discover/black-friday-cyber-monday-deals/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="正版软件授权">
+</article><article class="card " data-cat="正版软件授权" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>Zapier Professional 14天试用（12月活动）</h2></div>
 <p class="offer">12月内所有Free账号登录即自动开通Professional试用，1000 tasks，含AI字段/多步Zap；12月17-31日启动的为14天</p>
 <p class="meta">原价：US$19.99/月起（年付口径）</p>
 <p class="meta dl">截止：2026-12-31内登录启动（官方未注明时刻与时区；今天是最后启动日）</p>
 <p class="meta">old_user：能领，现有Free账号登录自动开通 · region：未见地区限制（未核实） · real_name：不需要 · card_required：不需要，官方明示无需付款方式 · auto_renew：不会，试用结束自动回Free且不收费</p>
 <a class="btn" href="https://help.zapier.com/hc/en-us/articles/8496197192461-Get-started-with-your-free-Zapier-trial" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="Steam/Epic免费游戏">
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="0">
 <div class="head"><span class="badge gB">B</span><h2>Train Simulator Classic: The Holiday Express（Steam）</h2></div>
 <p class="offer">免费领取永久入库；虽标DLC，开发者说明自带所需内容、无本体也可玩</p>
 <p class="meta">原价：US$6.99</p>
 <p class="meta dl">截止：2027-01-05 02:00（北京时间；2027-01-04 18:00 UTC）</p>
 <p class="meta">old_user：能领 · region：未见地区排除（未核实） · real_name：不需要 · card_required：不需要，选$0的Add to Account勿选付费包 · auto_renew：不会</p>
 <a class="btn" href="https://store.steampowered.com/app/222621" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="Steam/Epic免费游戏">
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="0">
+<div class="head"><span class="badge gB">B</span><h2>Deep Drift Signal Below（Steam）</h2></div>
+<p class="offer">2026-12-30开发者在Steam公布将由免费转付费；转付费前把免费许可证加入Steam库，之后永久保留（含后续更新）</p>
+<p class="meta">原价：计划转付费价 US$2.99（当前免费）</p>
+<p class="meta dl">截止：计划2027-01-15转付费（以Steam审核/实施为准），须在此之前入库</p>
+<p class="meta">old_user：新老用户均可（免费入库） · region：未核实（商店页显示Free，未见地区限制） · real_name：未核实 · card_required：否 · auto_renew：否</p>
+<a class="btn" href="https://store.steampowered.com/app/4777880" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="免费API和Token额度" data-london="0">
+<div class="head"><span class="badge gB">B</span><h2>ScaleDown 五模型API</h2></div>
+<p class="offer">12月内五款任务模型免费不限量；新账号另有50M免费starter tokens</p>
+<p class="meta">原价：$0.05/百万输入token（输出免费）</p>
+<p class="meta dl">截止：免费不限量至2026-12-31（今日截止）；50M starter tokens未公布截止</p>
+<p class="meta">old_user：注册即可，老用户可领 · region：官网未声明地区限制 · real_name：未核实 · card_required：否 · auto_renew：否</p>
+<a class="btn" href="https://scaledown.ai/pricing" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="免费服务器" data-london="0">
+<div class="head"><span class="badge gB">B</span><h2>腾讯云轻量应用服务器免费体验</h2></div>
+<p class="offer">产品新用户免费1个月：2核2G/3Mbps/40G系统盘/200G流量</p>
+<p class="meta">原价：未核实</p>
+<p class="meta dl">截止：官网未公布活动截止；领后免费1个月，到期不续费释放</p>
+<p class="meta">old_user：仅轻量产品新用户，每账号一次 · region：中国大陆站，个人实名可领 · real_name：是，需个人实名认证 · card_required：否 · auto_renew：否，到期自动停机释放</p>
+<a class="btn" href="https://cloud.tencent.com/act/pro/free" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="平台会员限免" data-london="1">
+<div class="head"><span class="badge gB">B</span><h2>Amazon Prime Video £5影视信用额（UK定向）</h2></div>
+<p class="offer">免费£5用于Prime Video租/买影视，激活后30天内有效</p>
+<p class="meta">原价：£5</p>
+<p class="meta dl">截止：2026-12-31 23:59前激活（今日截止）</p>
+<p class="meta">old_user：未核实，定向账户才可激活 · region：英国Amazon账户 · real_name：未核实 · card_required：未核实，需开启1-Click · auto_renew：否</p>
+<a class="btn" href="https://www.moneysavingexpert.com/deals/amazon/" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="隐藏优惠兑换码" data-london="1">
+<div class="head"><span class="badge gB">B</span><h2>Greene King Guinness 0.0 免费一罐（英国）</h2></div>
+<p class="offer">参与酒吧免费Guinness 0.0一罐，短信券兑换</p>
+<p class="meta">原价：约£5（第三方估值）</p>
+<p class="meta dl">截止：2027-01-03 23:59前申领，2027-01-31前到店兑换</p>
+<p class="meta">old_user：每人限1次 · region：大不列颠参与酒吧，伦敦需用pub finder确认 · real_name：需姓名、邮箱、英国手机号 · card_required：否 · auto_renew：否</p>
+<a class="btn" href="https://www.greeneking.co.uk/guinness-zero-festive-pub-finder" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="平台会员限免" data-london="1">
+<div class="head"><span class="badge gB">B</span><h2>伦敦新年大游行 London New Year&#x27;s Day Parade 2027</h2></div>
+<p class="offer">2027-01-01 13:00-16:30 Piccadilly至Whitehall沿线人行道免费观看，无需票</p>
+<p class="meta">原价：看台票£90起，路边免费</p>
+<p class="meta dl">截止：2027-01-01 13:00-16:30 GMT</p>
+<p class="meta">old_user：所有人 · region：伦敦市中心 · real_name：否 · card_required：否 · auto_renew：否</p>
+<a class="btn" href="https://www.visitlondon.com/things-to-do/event/42844535-new-year-s-day-in-london" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="平台会员限免" data-london="1">
+<div class="head"><span class="badge gB">B</span><h2>Apple Fitness+ 老用户回归14天免费（UK定向）</h2></div>
+<p class="offer">曾订阅Fitness+用户，Fitness App内可能出现14天免费回归试用</p>
+<p class="meta">原价：£9.99/月</p>
+<p class="meta dl">截止：未核实（2026-12-22报道的定向推送）</p>
+<p class="meta">old_user：仅回归用户定向，非所有老用户都有 · region：英国 · real_name：Apple账户 · card_required：未核实，通常需Apple付款方式 · auto_renew：是，14天后£9.99/月，不用须取消</p>
+<a class="btn" href="https://everything-apple.com/news/returning-fitness-subscribers-can-start-2027-with-a-14-day-free-trial" target="_blank" rel="noopener">官方领取 →</a>
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="0">
 <div class="head"><span class="badge gC">C</span><h2>Train Sim World 7: Metrolink Holiday Train Pack（Steam DLC）</h2></div>
 <p class="offer">Steam免费领取后永久入库的节日列车DLC；需本体Train Sim World 7及San Bernardino Line路线DLC才能游玩</p>
 <p class="meta">原价：US$5.99</p>
 <p class="meta dl">截止：2027-01-05 02:00（北京时间；原标注2027-01-04 10:00疑为太平洋时间）</p>
 <p class="meta">old_user：能领 · region：未见地区限制（未核实） · real_name：不需要 · card_required：不需要，0元领取 · auto_renew：不会，永久入库</p>
 <a class="btn" href="https://store.steampowered.com/app/4680240" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="Steam/Epic免费游戏">
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="1">
 <div class="head"><span class="badge gC">C</span><h2>Bunnyhop（Epic Games Store）</h2></div>
 <p class="offer">治愈系平台冒险，免费领取后永久入库</p>
 <p class="meta">原价：US$4.99</p>
 <p class="meta dl">截止：2027-01-01 06:00（2026-12-31 22:00 UTC）</p>
 <p class="meta">old_user：能领 · region：据一家来源德国除外；中国大陆/英国未见排除，未核实 · real_name：不需要（未核实） · card_required：不需要，0元下单 · auto_renew：不会</p>
 <a class="btn" href="https://store.epicgames.com/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="AI会员">
+</article><article class="card " data-cat="AI会员" data-london="0">
 <div class="head"><span class="badge gC">C</span><h2>阶跃星辰Step Code新人50M Credits</h2></div>
 <p class="offer">新用户桌面端绑邀请码+首次成功调用后手动领50M Credits，全模型通用，仅限Step Code桌面端，额度2026-12-31到期清零</p>
 <p class="meta">原价：Plus套餐99元/月含1600M Credits（粗折50M约3元，仅供参考）</p>
 <p class="meta dl">截止：2026-12-31 23:59</p>
 <p class="meta">old_user：不能，仅新用户 · region：限国内个人实名用户，企业与海外账号不参与 · real_name：需要个人实名认证 · card_required：不需要（未核实） · auto_renew：不会</p>
 <a class="btn" href="https://platform.stepfun.com/step-code" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="0">
 <div class="head"><span class="badge gC">C</span><h2>支付宝「零违法答题有礼」</h2></div>
 <p class="offer">答题抽消费红包（最高88元，数量有限）及高德5元券、流量/话费/电费红包等生活权益</p>
 <p class="meta">原价：奖品面额0.08-88元红包及生活权益券</p>
 <p class="meta dl">截止：2026-12-31 23:59:59（今日结束）</p>
 <p class="meta">old_user：能参与 · region：中国大陆 · real_name：可能要（奖品税务申报需配合实名信息） · card_required：否 · auto_renew：否</p><p class="code">兑换码：<b>支付宝搜索词：文明出行赢取一吨油（来源为本地宝整理的活动规则）</b></p>
 <a class="btn" href="支付宝APP搜「交管」或「文明出行赢取一吨油」（官方APP内入口）" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="平台会员限免">
+</article><article class="card " data-cat="平台会员限免" data-london="1">
 <div class="head"><span class="badge gC">C</span><h2>Apple TV（英国）7天免费试用</h2></div>
 <p class="offer">7天免费试用Apple TV原创剧集电影；新购Apple硬件另有3个月免费（限激活后3个月内领取）</p>
 <p class="meta">原价：£9.99/月</p>
 <p class="meta dl">截止：未公布截止（官网现行政策）</p>
 <p class="meta">old_user：未核实（通常限新订阅者，用户已有Apple Music但无Apple TV记录） · region：英国区Apple账号 · real_name：否 · card_required：未核实（需Apple账号付款方式） · auto_renew：是（试用后£9.99/月自动续费）</p>
 <a class="btn" href="https://tv.apple.com/gb/channel/apple-tv/tvs.sbd.4000?at=1000l36Fi&amp;ct=RTNov25&amp;itsct=tv_box_link&amp;itscg=30200" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="正版软件授权">
+</article><article class="card " data-cat="正版软件授权" data-london="0">
 <div class="head"><span class="badge gC">C</span><h2>Geekersoft Compressor（WiseCleaner圣诞赠送第11轮）</h2></div>
 <p class="offer">文件批量压缩工具1年VIP授权，邮件发激活码</p>
 <p class="meta">原价：US$29.99（1年授权标价）</p>
 <p class="meta dl">截止：2027-01-02（本轮12月31日-1月2日，时区未核实）；激活截止2027-01-31</p>
 <p class="meta">old_user：能领 · region：未见地区限制（未核实） · real_name：不需要，需填邮箱收码 · card_required：不需要 · auto_renew：不会（未核实）</p>
 <a class="btn" href="https://www.wisecleaner.com/cp/christmas2026/xmasgw.html" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="Steam/Epic免费游戏">
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="0">
 <div class="head"><span class="badge gC">C</span><h2>Together After Dark（Epic Games Store）</h2></div>
 <p class="offer">开发者促销免费领取永久入库（Windows本体），恐怖题材小品，评价约51%好评</p>
 <p class="meta">原价：US$2.99</p>
 <p class="meta dl">截止：2027-01-02 11:03（北京时间，03:03 UTC；个别来源写1月2日23:59 UTC，以早者为准）</p>
 <p class="meta">old_user：能领 · region：未核实 · real_name：不需要 · card_required：不需要，0元下单 · auto_renew：不会</p>
 <a class="btn" href="https://store.epicgames.com/" target="_blank" rel="noopener">官方领取 →</a>
-</article><article class="card " data-cat="Steam/Epic免费游戏">
+</article><article class="card " data-cat="Steam/Epic免费游戏" data-london="0">
 <div class="head"><span class="badge gC">C</span><h2>Courier of the Dead（Epic Games Store）</h2></div>
 <p class="offer">开发者促销免费领取永久入库（Windows本体），恐怖题材小品</p>
 <p class="meta">原价：US$6.99</p>
@@ -436,5 +507,5 @@ footer{text-align:center;color:#7a7064;font-size:13px;padding:0 16px 28px}
 document.querySelectorAll('.chip').forEach(b=>b.onclick=()=>{
 document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));b.classList.add('on');
 document.querySelectorAll('.card').forEach(c=>c.style.display=
-(!b.dataset.f||c.dataset.cat===b.dataset.f)?'':'none');});
+(!b.dataset.f||(b.dataset.f==='__london__'?c.dataset.london==='1':c.dataset.cat===b.dataset.f))?'':'none');});
 </script></body></html>
